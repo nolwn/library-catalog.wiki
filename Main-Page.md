@@ -7,7 +7,7 @@ Because this library program will likely be running on computers at the library 
 The main page has a search bar [#19](https://github.com/nolwn/library-catalog/issues/19). It has a header which includes links to some things that user might want to do:
 
 1. Checkout a book
-2. See my checked out/held books
+2. [See my checked out/held books](https://github.com/nolwn/library-catalog/wiki/Dashboard)
 3. Contact the library
 
 There should also be a link called "librarian login."
