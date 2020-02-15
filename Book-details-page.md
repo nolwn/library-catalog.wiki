@@ -2,7 +2,7 @@
 
 ## A member
 
-A member should be able to see all the information relevant to that book. They should be able to see if it's checked out and they should be able to place a hold on it. If they already have a hold on the book, this should be indicated.
+A member should be able to see all the information relevant to that book. They should be able to see if it's checked out and they should be able to place a hold on it [#28](https://github.com/nolwn/library-catalog/issues/28). If they already have a hold on the book, this should be indicated.
 
 ## A Librarian
 
