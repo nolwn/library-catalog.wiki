@@ -6,4 +6,4 @@ A member should be able to see all the information relevant to that book. They s
 
 ## A Librarian
 
-A librarian should be able to see all the information relevant to that book. They should be able to see if it's checked out or if someone has a hold on the book. They should have access to a button that will **either** make the page editable, or take them to an edit page.
+A librarian should be able to see all the information relevant to that book. They should be able to see if it's checked out or if someone has a hold on the book. They should have access to a button that will **either** make the page editable, or take them to an edit page. They should be able to mark a book as damaged, lost or stolen.
