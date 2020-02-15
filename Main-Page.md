@@ -2,7 +2,7 @@
 
 Because this library program will likely be running on computers at the library which any library member can use, there should not be a way of logging in as a member. Instead, members will use their library card numbers to validate any user specific actions they take on the web program.
 
-# User Flow
+# Usage
 
 The main page has a search bar [#19](https://github.com/nolwn/library-catalog/issues/19). It has a header which includes links to some things that user might want to do:
 
