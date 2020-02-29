@@ -10,7 +10,7 @@ The main page has a search bar [#19](https://github.com/nolwn/library-catalog/is
 
 1. [Checkout a book](https://github.com/nolwn/library-catalog/wiki/Checkout)
 2. [See my checked out/held books](https://github.com/nolwn/library-catalog/wiki/Dashboard)
-3. Contact the library
+3. [Contact the library](https://github.com/nolwn/library-catalog/wiki/Contact-the-Library)
 
 There should also be a link called "librarian login."
 
