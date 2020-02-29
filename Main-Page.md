@@ -12,6 +12,6 @@ The main page has a search bar [#19](https://github.com/nolwn/library-catalog/is
 2. [[See my checked out/held books|Dashboard]]
 3. [[Contact the library|Contact-the-Library]]
 
-There should also be a link called "librarian login."
+There should also be a link called [[Librarian login|login]].
 
 A user can select what part of a book they are searching for (author, title, etc.). The default part is called "keyword" which will look for matches against any part of the book. When a user clicks search, or pressed Return/Enter from the search bar, they will be taken to the search results page.
